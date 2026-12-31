@@ -163,7 +163,7 @@ Example:
 ![Security Group](images/securitygroup.png)
 
 ### 3. Linux Terminal
-![Linux Terminal](images/instance connect.png)
+![Linux Terminal](images/instanceconnect.png)
 
 ### 4. Apache Installation
 ![Apache Installation](images/httpd.png)
