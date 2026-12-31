@@ -157,22 +157,22 @@ Add your screenshots inside the `screenshots/` directory.
 Example:
 
 ### 1. EC2 Instance Running
-![EC2 Instance](screenshots/01-ec2-instance.png)
+![EC2 Instance](images/ec2.png)
 
 ### 2. Security Group Configuration
-![Security Group](screenshots/02-security-group.png)
+![Security Group](images/securitygroup.png)
 
 ### 3. Linux Terminal
-![Linux Terminal](screenshots/03-linux-terminal.png)
+![Linux Terminal](images/instance connect.png)
 
 ### 4. Apache Installation
-![Apache Installation](screenshots/04-apache-installation.png)
+![Apache Installation](images/httpd.png)
 
 ### 5. Apache Service Running
-![Apache Running](screenshots/05-apache-running.png)
+![Apache Running](images/httpdactive.png)
 
 ### 6. Successfully Hosted Website
-![Hosted Website](screenshots/06-live-website.png)
+![Hosted Website](images/website.png)
 
 ## 🔐 Security Best Practices
 
